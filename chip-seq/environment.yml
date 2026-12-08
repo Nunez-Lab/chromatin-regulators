@@ -1,0 +1,24 @@
+# conda env for the whole analysis:  conda env create -f environment.yml && conda activate crs-h3k27ac
+name: crs-h3k27ac
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python>=3.10
+  - pandas
+  - numpy
+  - matplotlib
+  - jupyter
+  - fastqc
+  - multiqc
+  - cutadapt
+  - bowtie2
+  - samtools
+  - bedtools
+  - deeptools
+  - macs3
+  - r-base>=4.2
+  - r-dplyr
+  - bioconductor-diffbind
+  - bioconductor-edger
